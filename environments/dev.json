@@ -1,0 +1,10 @@
+{
+  "environment": "dev",
+  "prefix": "platform-demo-dev",
+  "location": "uksouth",
+  "network": "10.60.0.0/16",
+  "subnet": "10.60.1.0/24",
+  "storage_name": "platformdemodev001",
+  "owner": "platform",
+  "retention_days": 7
+}
