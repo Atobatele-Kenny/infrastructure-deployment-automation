@@ -1,0 +1,9 @@
+variable "subscription_id" { type = string }
+variable "environment" { type = string }
+variable "prefix" { type = string }
+variable "location" { type = string }
+variable "network" { type = string }
+variable "subnet" { type = string }
+variable "storage_name" { type = string }
+variable "owner" { type = string }
+variable "retention_days" { type = number }
